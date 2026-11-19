@@ -1,0 +1,95 @@
+@startuml sequence diagram генерации карточки
+
+skinparam sequence {
+    BoxBackgroundColor transparent
+    BoxBorderColor transparent
+    BoxBorderThickness 0
+}
+
+box "Система"
+
+    actor Пользователь
+    participant "Система" as System
+    database "SQLite" as DB
+    participant "Языковая модель" as AI
+
+    note over DB : В базе данных уже существует пустая карточка,\nсозданная пользователем ранее
+
+    == Выбор лексики и параметров генерации ==
+
+    loop Пока вся требуемая лексика не выбрана
+        Пользователь -> System : указатьФильтрЛексики(фильтры)
+        activate System
+        deactivate System
+
+        Пользователь -> System : выполнитьПоискЛексики()
+        activate System
+        System --> Пользователь : списокЛексики
+        deactivate System
+
+        Пользователь -> System : выбратьЛексику(выбраннаяЛексика)
+        activate System
+        System --> Пользователь: списокЛексики
+        deactivate System
+    end
+
+    Пользователь -> System : выбратьУровеньЯпонскогоЯзыка(уровень)
+    activate System
+    deactivate System
+    Пользователь -> System : выбратьЮнитУчебника(номерЮнита)
+    activate System
+    deactivate System
+    Пользователь -> System : выбратьТипКарточки(тип)
+    activate System
+    deactivate System
+    Пользователь -> System : выбратьОбъемКарточки(объем)
+    activate System
+    deactivate System
+
+    == Генерация карточки ==
+
+    Пользователь -> System : выполнитьГенерациюКарточки()
+    activate System
+
+    System -> System : проверитьПодключение()
+
+    alt Подключения нет
+        System --> Пользователь : сообщениеОбОшибке
+        note over System : Генерация отменена
+        deactivate System
+
+    else Подключение есть
+        System -> System : сформироватьЗапрос(списокЛексики, уровень, номерЮнита, тип, объем)
+
+        System ->> AI : запроситьГенерациюКарточки(запрос)
+        activate AI
+
+        alt Ответ получен менее, чем за 15 секунд
+            AI --> System : данныеКарточки
+            deactivate AI
+            System -> System : валидироватьДанныеКарточки(данныеКарточки)
+
+            alt Данные валидны
+                System -> DB : записатьДанныеКарточки(данныеКарточки)
+                activate DB
+                DB --> System : данныеКарточки
+                deactivate DB
+                System --> Пользователь : карточка
+                deactivate System
+
+            else Данные невалидны
+                System --> Пользователь : сообщениеОбОшибке
+                deactivate System
+            end
+
+        else Превышен лимит ожидания в 15 секунд
+            System ->> AI : отменитьЗапросГенерации()
+            deactivate AI
+            System --> Пользователь : сообщениеОбОшибке
+            deactivate System
+        end
+    end
+
+end box
+
+@enduml
