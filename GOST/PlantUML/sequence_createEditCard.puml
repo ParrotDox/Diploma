@@ -1,0 +1,39 @@
+@startuml sequence diagram создание карточки
+
+actor "Пользователь" as user
+participant "Система" as system
+database "SQLite" as DB
+
+== Создание карточки ==
+
+user -> system : создатьКарточку()
+activate system
+    system -> DB : добавитьДанныеКарточки(данныеКарточки)
+
+    activate DB
+        DB -> DB : добавитьКарточку(данныеКарточки)
+        activate DB
+        deactivate DB
+        DB --> system : результатТранзакции
+    deactivate DB
+
+    system --> user : пустаяКарточка
+
+deactivate system
+
+== РедактироватьКарточку ==
+user --> system : редактироватьКарточку(данныеРедактирования)
+activate system
+    system -> DB : изменитьДанныеКарточки(данныеКарточки)
+
+    activate DB
+        DB -> DB : изменитьДанные(данныеКарточки)
+        activate DB
+        deactivate DB
+        DB --> system : результатТранзакции
+    deactivate DB
+
+    system --> user : редактированнаяКарточка
+deactivate system
+
+@enduml

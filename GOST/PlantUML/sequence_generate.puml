@@ -1,95 +1,77 @@
 @startuml sequence diagram генерации карточки
 
-skinparam sequence {
-    BoxBackgroundColor transparent
-    BoxBorderColor transparent
-    BoxBorderThickness 0
-}
+actor "Пользователь" as user
+participant "Система" as system
+database "Kanji-data" as KD
+participant "Языковая модель" as ai
+database "SQLite" as DB
 
-box "Система"
 
-    actor Пользователь
-    participant "Система" as System
-    database "SQLite" as DB
-    participant "Языковая модель" as AI
+note over user : Пользователь находится в\nокне генерации карточки
 
-    note over DB : В базе данных уже существует пустая карточка,\nсозданная пользователем ранее
+== Выбор параметров генерации ==
+loop Пока вся требуемая лексика не выбрана
 
-    == Выбор лексики и параметров генерации ==
+    user -> system : указатьФильтрЛексики(уровеньЯпонского, номерЮнита, текстовыйФильтр)
+    
+    user -> system : выполнитьПоискЛексики()
 
-    loop Пока вся требуемая лексика не выбрана
-        Пользователь -> System : указатьФильтрЛексики(фильтры)
-        activate System
-        deactivate System
+    activate system
+        
+        system -> KD : запроситьЛексику(уровеньЯпонского, списокСловЮнита, текстовыйФильтр)
 
-        Пользователь -> System : выполнитьПоискЛексики()
-        activate System
-        System --> Пользователь : списокЛексики
-        deactivate System
+        activate KD
+            KD -> KD : найтиЛексику(параметрыПоиска)
+            activate KD
+            deactivate KD
+            KD --> system : найденнаяЛексика
+        deactivate KD
 
-        Пользователь -> System : выбратьЛексику(выбраннаяЛексика)
-        activate System
-        System --> Пользователь: списокЛексики
-        deactivate System
-    end
+        system --> user : найденнаяЛексика
+    deactivate system
 
-    Пользователь -> System : выбратьУровеньЯпонскогоЯзыка(уровень)
-    activate System
-    deactivate System
-    Пользователь -> System : выбратьЮнитУчебника(номерЮнита)
-    activate System
-    deactivate System
-    Пользователь -> System : выбратьТипКарточки(тип)
-    activate System
-    deactivate System
-    Пользователь -> System : выбратьОбъемКарточки(объем)
-    activate System
-    deactivate System
+    user -> system : выбратьЛексику(выбраннаяЛексика)
 
-    == Генерация карточки ==
+    activate system
+    deactivate system
 
-    Пользователь -> System : выполнитьГенерациюКарточки()
-    activate System
+end
 
-    System -> System : проверитьПодключение()
+user -> system : выбратьУровеньЯпонского(уровень)
+user -> system : выбратьНомерЮнита(номерЮнита)
+user -> system : выбратьТипКарточки(типКарточки)
+user -> system : выбратьОбъемКарточки(объемКарточки)
+== Генерация карточки ==
+user -> system : выполнитьГенерацию()
 
-    alt Подключения нет
-        System --> Пользователь : сообщениеОбОшибке
-        note over System : Генерация отменена
-        deactivate System
+activate system
+    
+    system -> ai : отправитьЗапросНаГенерацию(выбраннаяЛексика, уровень, номерЮнита, типКарточки, объемКарточки)
 
-    else Подключение есть
-        System -> System : сформироватьЗапрос(списокЛексики, уровень, номерЮнита, тип, объем)
+    activate ai
 
-        System ->> AI : запроситьГенерациюКарточки(запрос)
-        activate AI
+        ai -> ai : сформироватьОтвет(параметрыГенерации)
+        activate ai
+        deactivate ai
 
-        alt Ответ получен менее, чем за 15 секунд
-            AI --> System : данныеКарточки
-            deactivate AI
-            System -> System : валидироватьДанныеКарточки(данныеКарточки)
+        ai --> system : содержаниеКарточки
 
-            alt Данные валидны
-                System -> DB : записатьДанныеКарточки(данныеКарточки)
-                activate DB
-                DB --> System : данныеКарточки
-                deactivate DB
-                System --> Пользователь : карточка
-                deactivate System
+    deactivate ai
 
-            else Данные невалидны
-                System --> Пользователь : сообщениеОбОшибке
-                deactivate System
-            end
+    system -> DB : изменитьДанныеКарточки(данныеКарточки)
 
-        else Превышен лимит ожидания в 15 секунд
-            System ->> AI : отменитьЗапросГенерации()
-            deactivate AI
-            System --> Пользователь : сообщениеОбОшибке
-            deactivate System
-        end
-    end
+    activate DB
 
-end box
+        DB -> DB : изменитьДанные(данныеКарточки)
+        activate DB
+        deactivate DB
+        DB --> system : результатТранзакции
+
+    deactivate DB
+
+    system --> user : редактированнаяКарточка
+
+deactivate system
+
 
 @enduml
