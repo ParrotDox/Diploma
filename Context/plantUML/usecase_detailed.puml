@@ -1,0 +1,136 @@
+@startuml
+left to right direction
+skinparam defaultFontName "Times New Roman"
+skinparam DefaultFontSize 15
+skinparam shadowing false
+skinparam monochrome true
+skinparam nodesep 12
+skinparam ranksep 21
+
+actor "Пользователь" as user
+actor "Языковая модель" as languageModel
+actor "Печатающее устройство" as printer
+
+rectangle "АИС изучения лексики японского языка" {
+  package "Управление набором" as sets {
+    usecase "Управлять\nнабором" as setsSummary
+
+    usecase "Создать набор" as createSet
+    usecase "Редактировать набор" as editSet
+    usecase "Добавить колоду в набор" as addDeck
+    usecase "Удалить колоду из набора" as removeDeck
+    usecase "Уничтожить набор\nиз хранилища наборов" as destroySet
+    usecase "Посмотреть набор" as viewSet
+    usecase "Выборочно импортировать набор" as importSet
+    usecase "Экспортировать набор" as exportSet
+    usecase "Посмотреть статистику\nуспеваемости по набору" as setStats
+
+    setsSummary <|-- createSet
+    setsSummary <|-- editSet
+    setsSummary <|-- addDeck
+    setsSummary <|-- removeDeck
+    setsSummary <|-- destroySet
+    setsSummary <|-- viewSet
+    setsSummary <|-- importSet
+    setsSummary <|-- exportSet
+    setsSummary <|-- setStats
+  }
+
+  package "Управление колодой" as decks {
+    usecase "Управлять\nколодой" as decksSummary
+
+    usecase "Создать колоду" as createDeck
+    usecase "Редактировать колоду" as editDeck
+    usecase "Добавить карточку в колоду" as addCard
+    usecase "Удалить карточку из колоды" as removeCard
+    usecase "Уничтожить колоду\nиз хранилища колод" as destroyDeck
+    usecase "Посмотреть колоду" as viewDeck
+    usecase "Посмотреть статистику\nуспеваемости по колоде" as deckStats
+
+    decksSummary <|-- createDeck
+    decksSummary <|-- editDeck
+    decksSummary <|-- addCard
+    decksSummary <|-- removeCard
+    decksSummary <|-- destroyDeck
+    decksSummary <|-- viewDeck
+    decksSummary <|-- deckStats
+  }
+
+  package "Управление карточкой" as cards {
+    usecase "Управлять\nкарточкой" as cardsSummary
+
+    usecase "Создать карточку" as createCard
+    usecase "Редактировать карточку" as editCard
+    usecase "Уничтожить карточку\nиз хранилища карточек" as destroyCard
+    usecase "Посмотреть карточку" as viewCard
+
+    cardsSummary <|-- createCard
+    cardsSummary <|-- editCard
+    cardsSummary <|-- destroyCard
+    cardsSummary <|-- viewCard
+  }
+
+  package "Управление генерацией карточки" as generation {
+    usecase "Управлять\nгенерацией" as generationSummary
+
+    usecase "Выполнить поиск лексики" as searchLexicon
+    usecase "Указать фильтр лексики" as filterLexicon
+    usecase "Выбрать лексику" as selectWords
+    usecase "Выбрать уровень японского языка" as selectLevel
+    usecase "Выбрать юнит учебника\n«Minna no nihongo»" as selectUnit
+    usecase "Выбрать тип карточки" as selectType
+    usecase "Выбрать объем карточки" as selectSize
+    usecase "Выполнить генерацию карточки" as generateCard
+
+    generationSummary <|-- searchLexicon
+    generationSummary <|-- filterLexicon
+    generationSummary <|-- selectWords
+    generationSummary <|-- selectLevel
+    generationSummary <|-- selectUnit
+    generationSummary <|-- selectType
+    generationSummary <|-- selectSize
+    generationSummary <|-- generateCard
+  }
+
+  package "Управление печатью" as printing {
+    usecase "Управлять\nпечатью" as printingSummary
+
+    usecase "Посмотреть ожидаемый\nрезультат печати" as previewPrint
+    usecase "Распечатать карточку" as printCard
+
+    printingSummary <|-- previewPrint
+    printingSummary <|-- printCard
+  }
+
+  package "Управление уроком" as lesson {
+    usecase "Управлять\nуроком" as lessonSummary
+
+    usecase "Начать урок" as startLesson
+    usecase "Показать ответ на карточку" as showAnswer
+    usecase "Оценить сложность карточки" as rateCard
+
+    lessonSummary <|-- startLesson
+    lessonSummary <|-- showAnswer
+    lessonSummary <|-- rateCard
+  }
+
+  package "Управление экранными функциями" as screen {
+    usecase "Управлять\nэкранными функциями" as screenSummary
+
+    usecase "Вывести информацию о лексике\nпри указании на нее курсором" as showLexicon
+
+    screenSummary <|-- showLexicon
+  }
+}
+
+user -- setsSummary
+user -- decksSummary
+user -- cardsSummary
+user -- generationSummary
+user -- printingSummary
+user -- lessonSummary
+user -- screenSummary
+generateCard -- languageModel
+printCard -- printer
+
+@enduml

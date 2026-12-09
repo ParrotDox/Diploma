@@ -1,0 +1,40 @@
+@startuml
+left to right direction
+skinparam componentStyle rectangle
+
+actor "Пользователь" as User
+cloud "Внешняя языковая модель" as Model
+node "Печатающее устройство" as Printer
+
+rectangle "Рабочее устройство пользователя" {
+  rectangle "Настольное приложение АИС" {
+    component "Пользовательский интерфейс\nHTML, CSS, JavaScript" as UI
+
+    rectangle "Прикладное ядро\nЕдиный процесс Rust / Tauri" {
+      component "Управление и организация\nобучающих материалов" as Materials
+      component "Обучение и аналитика" as Learning
+      component "Импорт и экспорт" as Exchange
+      component "Генерация и валидация\nSenseiCheck" as Generation
+    }
+  }
+
+  database "Пользовательские данные\nSQLite" as Store
+  artifact "Встроенный справочник\nлексики" as Dictionary
+  database "Эталонные языковые данные\nSenseiCheck" as Reference
+  artifact "Файлы обмена\nJSON" as Files
+}
+
+User -- UI
+
+UI --> Materials : карточки, колоды и наборы
+UI --> Learning : урок и статистика
+Materials --> Generation : запрос с параметрами карточки
+Materials --> Exchange : импорт, экспорт и печать
+Materials --> Store : материалы и связи
+Materials --> Dictionary : поиск и справочные сведения
+Learning --> Store : карточки и результаты уроков
+Generation --> Reference : проверка материала
+Generation --> Model : генерация по HTTPS
+Exchange --> Files : чтение и запись
+Exchange --> Printer : печатный документ А4
+@enduml
