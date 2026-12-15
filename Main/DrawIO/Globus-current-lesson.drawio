@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Порядок занятия в центре «Глобус»" id="Globus-current-lesson-1">
+    <mxGraphModel page="1" pageWidth="1050" pageHeight="952" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lane-0" value="Преподаватель" style="swimlane;startSize=39;whiteSpace=wrap;horizontal=1;fillColor=#E0E0E0;swimlaneFillColor=#FAFAFA;strokeColor=#858585;container=0;fontSize=21;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="12.0" y="8" width="513.0" height="935" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-1" value="Обучающийся" style="swimlane;startSize=39;whiteSpace=wrap;horizontal=1;fillColor=#E0E0E0;swimlaneFillColor=#FAFAFA;strokeColor=#858585;container=0;fontSize=21;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="525.0" y="8" width="513.0" height="935" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="" style="fillColor=#F2F2F2;ellipse;fillColor=#222222;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="770.0" y="74.0" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="repeat" value="Письменно повторяет старую лексику&#10;в тетради или на доске" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=17;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="596.0" y="124.0" width="372" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="remember" value="При необходимости напоминает,&#10;где остановились" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=17;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="547.5" y="189.0" width="469" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="topic" value="Сверяет тему с учебником,&#10;заметками или напоминанием" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=17;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="82.0" y="254.0" width="372" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="known" value="Материал юнита&#10;уже разобран?" style="fillColor=#F2F2F2;rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="147.0" y="317.5" width="242" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="vocab" value="Вводит новую лексику юнита" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=17;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="82.0" y="384.0" width="372" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="grammar" value="Разбирает грамматику&#10;и конструкции юнита" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=17;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="82.0" y="449.0" width="372" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="join" value="" style="fillColor=#F2F2F2;rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="766.0" y="535.0" width="32" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="work" value="Продолжает упражнения:&#10;аудирование, чтение,&#10;вставка слов и тесты" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=17;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="596.0" y="577.5" width="372" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="review" value="Проверяет ответы и определяет,&#10;что нужно повторить" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=17;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="82.0" y="644.0" width="372" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="home" value="Показывает домашнее задание&#10;или отправляет его в мессенджере" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=17;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="82.0" y="709.0" width="372" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="" style="fillColor=#F2F2F2;shape=doubleEllipse;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="254.5" y="787.5" width="27" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-0" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="start" target="repeat" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="repeat" target="remember" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="remember" target="topic" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="782" y="248.5" />
+              <mxPoint x="268" y="248.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-3" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="topic" target="known" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="[нет]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="known" target="vocab" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="[да]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" source="known" target="join" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="782" y="346" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-6" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="vocab" target="grammar" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" source="grammar" target="join" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="268" y="541" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-8" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="join" target="work" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="work" target="review" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="782" y="639.25" />
+              <mxPoint x="268" y="639.25" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-10" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="review" target="home" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-11" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=15;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="home" target="end" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
