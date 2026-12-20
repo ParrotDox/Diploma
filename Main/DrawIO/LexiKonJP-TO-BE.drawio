@@ -47,7 +47,7 @@
         <mxCell id="params" value="Проверяет параметры&#10;и вызывает SenseiCheck" style="fillColor=#DDDDDD;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
           <mxGeometry x="727.0" y="659.8000000000001" width="280" height="56" as="geometry" />
         </mxCell>
-        <mxCell id="words" value="Выбирает целевую лексику" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
+        <mxCell id="words" value="При необходимости&#10;выбирает целевую лексику" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
           <mxGeometry x="385.0" y="575.8000000000001" width="280" height="56" as="geometry" />
         </mxCell>
         <mxCell id="options" value="Задаёт тип, объём, уровень&#10;JLPT и юнит для генерации" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
