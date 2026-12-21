@@ -1,94 +1,93 @@
-<?xml version='1.0' encoding='utf-8'?>
-<mxfile host="app.diagrams.net">
+<mxfile host="Electron">
   <diagram name="Интерактивный урок" id="LexiKonJP-lesson-1">
-    <mxGraphModel page="1" pageWidth="1050" pageHeight="1261" background="#FFFFFF">
+    <mxGraphModel dx="3235" dy="2343" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1050" pageHeight="1261" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="lane-0" value="Пользователь" style="swimlane;startSize=39;whiteSpace=wrap;horizontal=1;fillColor=#E0E0E0;swimlaneFillColor=#FAFAFA;strokeColor=#858585;container=0;fontSize=21;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="12.0" y="8" width="513.0" height="1244" as="geometry" />
+        <mxCell id="lane-0" parent="1" style="swimlane;startSize=39;whiteSpace=wrap;horizontal=1;swimlaneFillColor=#FAFAFA;container=0;fontSize=21;fontStyle=1;" value="Пользователь" vertex="1">
+          <mxGeometry height="1244" width="513" x="12" y="8" as="geometry" />
         </mxCell>
-        <mxCell id="lane-1" value="LexiKonJP" style="swimlane;startSize=39;whiteSpace=wrap;horizontal=1;fillColor=#E0E0E0;swimlaneFillColor=#FAFAFA;strokeColor=#858585;container=0;fontSize=21;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="525.0" y="8" width="513.0" height="1244" as="geometry" />
+        <mxCell id="lane-1" parent="1" style="swimlane;startSize=39;whiteSpace=wrap;horizontal=1;swimlaneFillColor=#FAFAFA;container=0;fontSize=21;fontStyle=1;" value="LexiKonJP" vertex="1">
+          <mxGeometry height="1244" width="513" x="525" y="8" as="geometry" />
         </mxCell>
-        <mxCell id="start" value="" style="fillColor=#F2F2F2;ellipse;fillColor=#222222;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="256.0" y="71.0" width="24" height="24" as="geometry" />
+        <mxCell id="start" parent="1" style="ellipse;fillColor=#222222;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="256" y="71" as="geometry" />
         </mxCell>
-        <mxCell id="setup" value="Выбирает набор или колоду и задаёт&#10;максимальное количество карточек" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="70.0" y="122.19999999999999" width="396" height="56" as="geometry" />
+        <mxCell id="setup" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Выбирает набор или колоду и задаёт&#xa;максимальное количество карточек" vertex="1">
+          <mxGeometry height="56" width="396" x="70" y="122.19999999999999" as="geometry" />
         </mxCell>
-        <mxCell id="test" value="Проверяет, что введено целое число&#10;больше нуля" style="fillColor=#DDDDDD;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="556.5" y="122.19999999999999" width="451" height="56" as="geometry" />
+        <mxCell id="test" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Проверяет, что введено целое число&#xa;больше нуля" vertex="1">
+          <mxGeometry height="56" width="451" x="556.5" y="122.19999999999999" as="geometry" />
         </mxCell>
-        <mxCell id="valid" value="Ввод верен?" style="fillColor=#F2F2F2;rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="653.0" y="210.6" width="258" height="64" as="geometry" />
+        <mxCell id="valid" parent="1" style="rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" value="Ввод верен?" vertex="1">
+          <mxGeometry height="64" width="258" x="653" y="210.6" as="geometry" />
         </mxCell>
-        <mxCell id="bad" value="Читает сообщение об ошибке&#10;и исправляет ввод" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="70.0" y="214.6" width="396" height="56" as="geometry" />
+        <mxCell id="bad" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Читает сообщение об ошибке&#xa;и исправляет ввод" vertex="1">
+          <mxGeometry height="56" width="396" x="70" y="214.6" as="geometry" />
         </mxCell>
-        <mxCell id="select" value="Отбирает новые заполненные карточки&#10;и те, которые уже пора повторить" style="fillColor=#DDDDDD;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="556.5" y="307.0" width="451" height="56" as="geometry" />
+        <mxCell id="select" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Отбирает новые заполненные карточки&#xa;и те, которые уже пора повторить" vertex="1">
+          <mxGeometry height="56" width="451" x="556.5" y="307" as="geometry" />
         </mxCell>
-        <mxCell id="limit" value="Исключает повторы и ограничивает число&#10;карточек заданным максимумом" style="fillColor=#DDDDDD;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="556.5" y="391.0" width="451" height="56" as="geometry" />
+        <mxCell id="limit" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Исключает повторы и ограничивает число&#xa;карточек заданным максимумом" vertex="1">
+          <mxGeometry height="56" width="451" x="556.5" y="391" as="geometry" />
         </mxCell>
-        <mxCell id="exists" value="Есть&#10;карточки?" style="fillColor=#F2F2F2;rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="653.0" y="479.4" width="258" height="64" as="geometry" />
+        <mxCell id="exists" parent="1" style="rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" value="Есть&#xa;карточки?" vertex="1">
+          <mxGeometry height="64" width="258" x="653" y="479.4" as="geometry" />
         </mxCell>
-        <mxCell id="none" value="Получает сообщение об отсутствии&#10;карточек для повторения" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="42.5" y="483.4" width="451" height="56" as="geometry" />
+        <mxCell id="none" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Получает сообщение об отсутствии&#xa;карточек для повторения" vertex="1">
+          <mxGeometry height="56" width="451" x="42.5" y="483.4" as="geometry" />
         </mxCell>
-        <mxCell id="stop" value="" style="fillColor=#F2F2F2;shape=doubleEllipse;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="254.5" y="565.1" width="27" height="27" as="geometry" />
+        <mxCell id="stop" parent="1" style="shape=doubleEllipse;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" value="" vertex="1">
+          <mxGeometry height="27" width="27" x="254.5" y="565.1" as="geometry" />
         </mxCell>
-        <mxCell id="show" value="Показывает лицевую сторону карточки" style="fillColor=#DDDDDD;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="585.0" y="575.8" width="394" height="56" as="geometry" />
+        <mxCell id="show" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Показывает лицевую сторону карточки" vertex="1">
+          <mxGeometry height="56" width="394" x="585" y="575.8" as="geometry" />
         </mxCell>
-        <mxCell id="solve" value="Читает и переводит текст или вставляет&#10;слова. Запрашивает ответ" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="42.5" y="634.6" width="451" height="56" as="geometry" />
+        <mxCell id="solve" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Читает и переводит текст или вставляет&#xa;слова. Запрашивает ответ" vertex="1">
+          <mxGeometry height="56" width="451" x="42.5" y="634.6" as="geometry" />
         </mxCell>
-        <mxCell id="answer" value="Показывает обратную сторону карточки" style="fillColor=#DDDDDD;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="585.0" y="693.4" width="394" height="56" as="geometry" />
+        <mxCell id="answer" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Показывает обратную сторону карточки" vertex="1">
+          <mxGeometry height="56" width="394" x="585" y="693.4" as="geometry" />
         </mxCell>
-        <mxCell id="rate" value="Сверяет ответ и оценивает сложность&#10;карточки по шкале от 0 до 5" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="72.0" y="760.6" width="392" height="56" as="geometry" />
+        <mxCell id="rate" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Сверяет ответ и оценивает сложность&#xa;карточки по шкале от 0 до 5" vertex="1">
+          <mxGeometry height="56" width="392" x="72" y="760.6" as="geometry" />
         </mxCell>
-        <mxCell id="save" value="Вычисляет интервал и дату следующего&#10;показа. Записывает их вместе с оценкой" style="fillColor=#DDDDDD;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="581.0" y="836.2" width="402" height="56" as="geometry" />
+        <mxCell id="save" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Вычисляет интервал и дату следующего&#xa;показа. Записывает их вместе с оценкой" vertex="1">
+          <mxGeometry height="56" width="402" x="581" y="836.2" as="geometry" />
         </mxCell>
-        <mxCell id="ok" value="Запись&#10;успешна?" style="fillColor=#F2F2F2;rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="653.0" y="924.6" width="258" height="64" as="geometry" />
+        <mxCell id="ok" parent="1" style="rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" value="Запись&#xa;успешна?" vertex="1">
+          <mxGeometry height="64" width="258" x="653" y="924.6" as="geometry" />
         </mxCell>
-        <mxCell id="fail" value="Получает сообщение об ошибке записи.&#10;Текущая карточка остаётся открытой" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="71.0" y="928.6" width="394" height="56" as="geometry" />
+        <mxCell id="fail" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Получает сообщение об ошибке записи.&#xa;Текущая карточка остаётся открытой" vertex="1">
+          <mxGeometry height="56" width="394" x="71" y="928.6" as="geometry" />
         </mxCell>
-        <mxCell id="more" value="Продолжить&#10;урок?" style="fillColor=#F2F2F2;rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="653.0" y="1025.4" width="258" height="64" as="geometry" />
+        <mxCell id="more" parent="1" style="rhombus;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" value="Продолжить&#xa;урок?" vertex="1">
+          <mxGeometry height="64" width="258" x="653" y="1025.4" as="geometry" />
         </mxCell>
-        <mxCell id="result" value="Обновляет статистику и показывает&#10;итог по сохранённым оценкам" style="fillColor=#DDDDDD;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="556.5" y="1121.8" width="451" height="56" as="geometry" />
+        <mxCell id="result" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Обновляет статистику и показывает&#xa;итог по сохранённым оценкам" vertex="1">
+          <mxGeometry height="56" width="451" x="556.5" y="1121.8" as="geometry" />
         </mxCell>
-        <mxCell id="see" value="Просматривает итог урока" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="42.5" y="1121.8" width="451" height="56" as="geometry" />
+        <mxCell id="see" parent="1" style="rounded=1;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" value="Просматривает итог урока" vertex="1">
+          <mxGeometry height="56" width="451" x="42.5" y="1121.8" as="geometry" />
         </mxCell>
-        <mxCell id="end" value="" style="fillColor=#F2F2F2;shape=doubleEllipse;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" vertex="1" parent="1">
-          <mxGeometry x="254.5" y="1203.5" width="27" height="27" as="geometry" />
+        <mxCell id="end" parent="1" style="shape=doubleEllipse;fillColor=#FFFFFF;whiteSpace=wrap;html=0;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;" value="" vertex="1">
+          <mxGeometry height="27" width="27" x="254.5" y="1203.5" as="geometry" />
         </mxCell>
-        <mxCell id="edge-0" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="start" target="setup" parent="1" edge="1">
+        <mxCell id="edge-0" edge="1" parent="1" source="start" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="setup" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge-1" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" source="setup" target="test" parent="1" edge="1">
+        <mxCell id="edge-1" edge="1" parent="1" source="setup" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="test" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge-2" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="test" target="valid" parent="1" edge="1">
+        <mxCell id="edge-2" edge="1" parent="1" source="test" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="valid" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge-3" value="[нет]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" source="valid" target="bad" parent="1" edge="1">
+        <mxCell id="edge-3" edge="1" parent="1" source="valid" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="bad" value="[нет]">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="offset" x="0.0" y="-15.0" />
+            <mxPoint y="-15" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-4" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" source="bad" target="setup" parent="1" edge="1">
+        <mxCell id="edge-4" edge="1" parent="1" source="bad" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="setup" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="45" y="242.6" />
@@ -96,67 +95,67 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-5" value="[да]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="valid" target="select" parent="1" edge="1">
+        <mxCell id="edge-5" edge="1" parent="1" source="valid" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="select" value="[да]">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="offset" x="34.0" y="0.0" />
+            <mxPoint x="34" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-6" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="select" target="limit" parent="1" edge="1">
+        <mxCell id="edge-6" edge="1" parent="1" source="select" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="limit" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge-7" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="limit" target="exists" parent="1" edge="1">
+        <mxCell id="edge-7" edge="1" parent="1" source="limit" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="exists" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge-8" value="[нет]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" source="exists" target="none" parent="1" edge="1">
+        <mxCell id="edge-8" edge="1" parent="1" source="exists" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="none" value="[нет]">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="offset" x="0.0" y="-15.0" />
+            <mxPoint y="-15" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-9" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="none" target="stop" parent="1" edge="1">
+        <mxCell id="edge-9" edge="1" parent="1" source="none" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="stop" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge-10" value="[да]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="exists" target="show" parent="1" edge="1">
+        <mxCell id="edge-10" edge="1" parent="1" source="exists" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="show" value="[да]">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="offset" x="34.0" y="0.0" />
+            <mxPoint x="34" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-11" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" source="show" target="solve" parent="1" edge="1">
+        <mxCell id="edge-11" edge="1" parent="1" source="show" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="solve" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="782" y="662.6" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-12" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" source="solve" target="answer" parent="1" edge="1">
+        <mxCell id="edge-12" edge="1" parent="1" source="solve" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="answer" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="268" y="721.4" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-13" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" source="answer" target="rate" parent="1" edge="1">
+        <mxCell id="edge-13" edge="1" parent="1" source="answer" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="rate" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="782" y="788.6" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-14" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" source="rate" target="save" parent="1" edge="1">
+        <mxCell id="edge-14" edge="1" parent="1" source="rate" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="save" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="268" y="864.2" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-15" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="save" target="ok" parent="1" edge="1">
+        <mxCell id="edge-15" edge="1" parent="1" source="save" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="ok" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge-16" value="[нет]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" source="ok" target="fail" parent="1" edge="1">
+        <mxCell id="edge-16" edge="1" parent="1" source="ok" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="fail" value="[нет]">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="offset" x="0.0" y="-15.0" />
+            <mxPoint y="-15" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-17" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" source="fail" target="rate" parent="1" edge="1">
+        <mxCell id="edge-17" edge="1" parent="1" source="fail" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="rate" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="45" y="956.6" />
@@ -164,25 +163,25 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-18" value="[да]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="ok" target="more" parent="1" edge="1">
+        <mxCell id="edge-18" edge="1" parent="1" source="ok" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="more" value="[да]">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="offset" x="34.0" y="0.0" />
+            <mxPoint x="34" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-19" value="[нет]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="more" target="result" parent="1" edge="1">
+        <mxCell id="edge-19" edge="1" parent="1" source="more" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="result" value="[нет]">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="offset" x="34.0" y="0.0" />
+            <mxPoint x="34" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-20" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" source="result" target="see" parent="1" edge="1">
+        <mxCell id="edge-20" edge="1" parent="1" source="result" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="see" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge-21" value="" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="see" target="end" parent="1" edge="1">
+        <mxCell id="edge-21" edge="1" parent="1" source="see" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="end" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge-22" value="[да]" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeColor=#282828;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" source="more" target="show" parent="1" edge="1">
+        <mxCell id="edge-22" edge="1" parent="1" source="more" style="edgeStyle=segmentEdgeStyle;endArrow=block;strokeWidth=2;fontSize=16;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="show" value="[да]">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint as="offset" x="-27.0" y="177.80000000000007" />
+            <mxPoint x="-27" y="177.80000000000007" as="offset" />
             <Array as="points">
               <mxPoint x="1008" y="1057.4" />
               <mxPoint x="1008" y="603.8" />
