@@ -47,7 +47,7 @@
         <mxCell id="work" value="Выполняет упражнение на аудирование,&#10;чтение, вставку слов или тест" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
           <mxGeometry x="556.5" y="785.8" width="451" height="56" as="geometry" />
         </mxCell>
-        <mxCell id="review" value="Проверяет ответы и определяет,&#10;какие слова нужно повторить" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
+        <mxCell id="review" value="Проверяет ответы и определяет,&#10;какую лексику нужно повторить" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
           <mxGeometry x="42.5" y="869.8" width="451" height="56" as="geometry" />
         </mxCell>
         <mxCell id="home" value="Показывает домашнее задание&#10;или отправляет его в мессенджере" style="fillColor=#F2F2F2;rounded=1;whiteSpace=wrap;html=0;strokeColor=#303030;strokeWidth=2;fontSize=18;fontFamily=Segoe UI;" vertex="1" parent="1">
